@@ -25,6 +25,7 @@ Happy Coding! 💻✨
 | [0217-contains-duplicate](https://github.com/JakeWhart/LeetCode--C-/tree/main/0217-contains-duplicate/) | Easy |
 | [0303-range-sum-query-immutable](https://github.com/JakeWhart/LeetCode--C-/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0498-diagonal-traverse](https://github.com/JakeWhart/LeetCode--C-/tree/main/0498-diagonal-traverse/) | Medium |
+| [0643-maximum-average-subarray-i](https://github.com/JakeWhart/LeetCode--C-/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0661-image-smoother](https://github.com/JakeWhart/LeetCode--C-/tree/main/0661-image-smoother/) | Easy |
 | [0852-peak-index-in-a-mountain-array](https://github.com/JakeWhart/LeetCode--C-/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 | [0948-bag-of-tokens](https://github.com/JakeWhart/LeetCode--C-/tree/main/0948-bag-of-tokens/) | Medium |
@@ -201,4 +202,8 @@ Happy Coding! 💻✨
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/JakeWhart/LeetCode--C-/tree/main/0069-sqrtx/) | Easy |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0643-maximum-average-subarray-i](https://github.com/JakeWhart/LeetCode--C-/tree/main/0643-maximum-average-subarray-i/) | Easy |
 <!---LeetCode Topics End-->
