@@ -56,6 +56,7 @@ Happy Coding! 💻✨
 | [1189-maximum-number-of-balloons](https://github.com/JakeWhart/LeetCode--C-/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/JakeWhart/LeetCode--C-/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/JakeWhart/LeetCode--C-/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/JakeWhart/LeetCode--C-/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/JakeWhart/LeetCode--C-/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/JakeWhart/LeetCode--C-/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Math
@@ -93,6 +94,7 @@ Happy Coding! 💻✨
 | [1833-maximum-ice-cream-bars](https://github.com/JakeWhart/LeetCode--C-/tree/main/1833-maximum-ice-cream-bars/) | Medium |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/JakeWhart/LeetCode--C-/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/JakeWhart/LeetCode--C-/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/JakeWhart/LeetCode--C-/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -105,6 +107,7 @@ Happy Coding! 💻✨
 | [1833-maximum-ice-cream-bars](https://github.com/JakeWhart/LeetCode--C-/tree/main/1833-maximum-ice-cream-bars/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/JakeWhart/LeetCode--C-/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/JakeWhart/LeetCode--C-/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/JakeWhart/LeetCode--C-/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/JakeWhart/LeetCode--C-/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -133,6 +136,7 @@ Happy Coding! 💻✨
 | [1603-design-parking-system](https://github.com/JakeWhart/LeetCode--C-/tree/main/1603-design-parking-system/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/JakeWhart/LeetCode--C-/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1833-maximum-ice-cream-bars](https://github.com/JakeWhart/LeetCode--C-/tree/main/1833-maximum-ice-cream-bars/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/JakeWhart/LeetCode--C-/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -143,6 +147,7 @@ Happy Coding! 💻✨
 | [1678-goal-parser-interpretation](https://github.com/JakeWhart/LeetCode--C-/tree/main/1678-goal-parser-interpretation/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/JakeWhart/LeetCode--C-/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/JakeWhart/LeetCode--C-/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/JakeWhart/LeetCode--C-/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
