@@ -70,6 +70,7 @@ Happy Coding! 💻✨
 | [3658-gcd-of-odd-and-even-sums](https://github.com/JakeWhart/LeetCode--C-/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/JakeWhart/LeetCode--C-/tree/main/3754-concatenate-non-zero-digits-and-multiply-by-sum-i/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/JakeWhart/LeetCode--C-/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
+| [3894-traffic-signal-color](https://github.com/JakeWhart/LeetCode--C-/tree/main/3894-traffic-signal-color/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -149,6 +150,7 @@ Happy Coding! 💻✨
 | [1768-merge-strings-alternately](https://github.com/JakeWhart/LeetCode--C-/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/JakeWhart/LeetCode--C-/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/JakeWhart/LeetCode--C-/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3894-traffic-signal-color](https://github.com/JakeWhart/LeetCode--C-/tree/main/3894-traffic-signal-color/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -161,6 +163,7 @@ Happy Coding! 💻✨
 | [0498-diagonal-traverse](https://github.com/JakeWhart/LeetCode--C-/tree/main/0498-diagonal-traverse/) | Medium |
 | [1603-design-parking-system](https://github.com/JakeWhart/LeetCode--C-/tree/main/1603-design-parking-system/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/JakeWhart/LeetCode--C-/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/JakeWhart/LeetCode--C-/tree/main/3894-traffic-signal-color/) | Easy |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
