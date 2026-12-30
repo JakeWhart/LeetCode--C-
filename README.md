@@ -16,6 +16,7 @@ Happy Coding! 💻✨
 | [0001-two-sum](https://github.com/JakeWhart/LeetCode--C-/tree/main/0001-two-sum/) | Easy |
 | [0033-search-in-rotated-sorted-array](https://github.com/JakeWhart/LeetCode--C-/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/JakeWhart/LeetCode--C-/tree/main/0035-search-insert-position/) | Easy |
+| [0046-permutations](https://github.com/JakeWhart/LeetCode--C-/tree/main/0046-permutations/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/JakeWhart/LeetCode--C-/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0075-sort-colors](https://github.com/JakeWhart/LeetCode--C-/tree/main/0075-sort-colors/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/JakeWhart/LeetCode--C-/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
@@ -227,4 +228,8 @@ Happy Coding! 💻✨
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/JakeWhart/LeetCode--C-/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0046-permutations](https://github.com/JakeWhart/LeetCode--C-/tree/main/0046-permutations/) | Medium |
 <!---LeetCode Topics End-->
