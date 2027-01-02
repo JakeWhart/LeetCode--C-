@@ -146,6 +146,7 @@ Happy Coding! 💻✨
 | [0022-generate-parentheses](https://github.com/JakeWhart/LeetCode--C-/tree/main/0022-generate-parentheses/) | Medium |
 | [0125-valid-palindrome](https://github.com/JakeWhart/LeetCode--C-/tree/main/0125-valid-palindrome/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/JakeWhart/LeetCode--C-/tree/main/0680-valid-palindrome-ii/) | Easy |
+| [0784-letter-case-permutation](https://github.com/JakeWhart/LeetCode--C-/tree/main/0784-letter-case-permutation/) | Medium |
 | [1108-defanging-an-ip-address](https://github.com/JakeWhart/LeetCode--C-/tree/main/1108-defanging-an-ip-address/) | Easy |
 | [1189-maximum-number-of-balloons](https://github.com/JakeWhart/LeetCode--C-/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1678-goal-parser-interpretation](https://github.com/JakeWhart/LeetCode--C-/tree/main/1678-goal-parser-interpretation/) | Easy |
@@ -234,6 +235,7 @@ Happy Coding! 💻✨
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/JakeWhart/LeetCode--C-/tree/main/0022-generate-parentheses/) | Medium |
 | [0046-permutations](https://github.com/JakeWhart/LeetCode--C-/tree/main/0046-permutations/) | Medium |
+| [0784-letter-case-permutation](https://github.com/JakeWhart/LeetCode--C-/tree/main/0784-letter-case-permutation/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -242,4 +244,8 @@ Happy Coding! 💻✨
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/JakeWhart/LeetCode--C-/tree/main/0022-generate-parentheses/) | Medium |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0784-letter-case-permutation](https://github.com/JakeWhart/LeetCode--C-/tree/main/0784-letter-case-permutation/) | Medium |
 <!---LeetCode Topics End-->
