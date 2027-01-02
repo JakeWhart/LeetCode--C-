@@ -143,6 +143,7 @@ Happy Coding! 💻✨
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0022-generate-parentheses](https://github.com/JakeWhart/LeetCode--C-/tree/main/0022-generate-parentheses/) | Medium |
 | [0125-valid-palindrome](https://github.com/JakeWhart/LeetCode--C-/tree/main/0125-valid-palindrome/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/JakeWhart/LeetCode--C-/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [1108-defanging-an-ip-address](https://github.com/JakeWhart/LeetCode--C-/tree/main/1108-defanging-an-ip-address/) | Easy |
@@ -231,5 +232,14 @@ Happy Coding! 💻✨
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0022-generate-parentheses](https://github.com/JakeWhart/LeetCode--C-/tree/main/0022-generate-parentheses/) | Medium |
 | [0046-permutations](https://github.com/JakeWhart/LeetCode--C-/tree/main/0046-permutations/) | Medium |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0022-generate-parentheses](https://github.com/JakeWhart/LeetCode--C-/tree/main/0022-generate-parentheses/) | Medium |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0022-generate-parentheses](https://github.com/JakeWhart/LeetCode--C-/tree/main/0022-generate-parentheses/) | Medium |
 <!---LeetCode Topics End-->
